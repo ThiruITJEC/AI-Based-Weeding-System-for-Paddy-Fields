@@ -1,0 +1,9 @@
+{
+  "name": "Smart Weeding System",
+  "description": "Automated Paddy Weed Detection System for identifying weeds in paddy fields using computer vision.",
+  "requestFramePermissions": [
+    "camera",
+    "serial",
+    "usb"
+  ]
+}
